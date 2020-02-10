@@ -87,4 +87,4 @@ Code:
 
 Output:
 
-https://github.com/saxena-anshit/ICP3/blob/master/Screenshots/wordnet_output_entail.png
+![](https://github.com/saxena-anshit/ICP3/blob/master/Screenshots/wordnet_output_entail.png)
